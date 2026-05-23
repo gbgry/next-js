@@ -1,9 +1,15 @@
-const AboutUs = () => {
-    return(
-        <>
-        This is about us Page
-        </>
-    )
-}
+// const AboutUs = () => {
+//     return(
+//         <>
+//         This is about us Page
+//         </>
+//     )
+// }
 
-export default AboutUs
+// export default AboutUs
+
+const AboutUs = () => {
+  return <>This is about us page</>;
+};
+
+export default AboutUs;

@@ -1,10 +1,19 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <>
       <header className="w-full bg-white shadow-lg">
         <section className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
           <div className="size-25">
-            <img src="https://placehold.co/100x100" alt="" />
+            {/* <img src="https://placehold.co/100x100" alt="" /> */}
+            <Image
+              src={"https://broadwayinfosys.com/uploads/logo/1761457465_63567.svg"}
+              alt="logo"
+              width={100}
+              height={100}
+              className="size-25"
+            />
           </div>
           <nav>menu</nav>
           <nav>auth</nav>

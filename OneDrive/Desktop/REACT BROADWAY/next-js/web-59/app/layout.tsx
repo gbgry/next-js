@@ -37,6 +37,7 @@ import React from "react";
 import "./globals.css"
 import { Roboto, Roboto_Mono } from "next/font/google";
 import { Metadata } from "next";
+import Header from "@/components/header/Header";
 
 const Sans = Roboto({
   variable: "--font-custom-sans"
@@ -69,6 +70,7 @@ export default function RootLayout({children}: Readonly<{children: React.ReactNo
     <html className= {`${Sans.variable} ${FontMono.variable} antialiased h-full`} >
       <body>
         {/* <p className="bg-black text-background">test text</p> */}
+        <Header />
         {children}
       </body>
     </html>

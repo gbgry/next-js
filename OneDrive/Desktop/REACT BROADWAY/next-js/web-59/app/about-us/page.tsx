@@ -13,7 +13,6 @@ import Header from "@/header/Header";
 const AboutUs = () => {
   return (
     <>
-      <Header />
       This is about us page
     </>
   );

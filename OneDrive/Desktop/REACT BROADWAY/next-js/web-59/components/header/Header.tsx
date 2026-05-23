@@ -1,18 +1,21 @@
-import Image from "next/image"
+import Image from "next/image";
 
-export default function Header(){
-return(
+export default function Header() {
+  return (
     <>
-     <header className="w-full bg-white shadow-lg">
+      <header className="w-full bg-white shadow-lg">
         <section className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
           <div className="w-50">
             {/* <img src="https://placehold.co/100x100" alt="" /> */}
             <Image
-              src={"https://broadwayinfosys.com/uploads/logo/1761457465_63567.svg"}
+              src={
+                "https://broadwayinfosys.com/uploads/logo/1761457465_63567.svg"
+              }
               alt="logo"
               width={100}
               height={100}
-              className="w-full h-auto"
+              className="w-full"
+              loading="eager"
             />
           </div>
           <nav>menu</nav>
@@ -20,6 +23,5 @@ return(
         </section>
       </header>
     </>
-)
+  );
 }
-

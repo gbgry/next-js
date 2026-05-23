@@ -8,7 +8,10 @@ const nextConfig: NextConfig = {
       },
       {
         hostname: "broadwayinfosys.com"
-      }
+      },
+      // {
+      //   hostname: "*"
+      // }
     ],
   },
 };

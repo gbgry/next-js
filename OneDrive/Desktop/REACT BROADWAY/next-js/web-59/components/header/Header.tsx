@@ -5,7 +5,7 @@ export default function Header() {
     <>
       <header className="w-full bg-white shadow-lg">
         <section className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
-          <div className="w-50">
+          <div className="w-25">
             {/* <img src="https://placehold.co/100x100" alt="" /> */}
             <Image
               src={
@@ -14,7 +14,7 @@ export default function Header() {
               alt="logo"
               width={100}
               height={100}
-              className="w-full"
+              className="w-full h-auto"
               loading="eager"
             />
           </div>

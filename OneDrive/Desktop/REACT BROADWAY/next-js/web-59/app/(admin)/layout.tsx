@@ -20,13 +20,15 @@ export default function AdminLayout({
   return (
     <html className={`${PoppinsSans.variable} antialiased h-full`}>
       <body>
-        <header>Admin Header</header>
-        <section>
-          <aside>Sidebar</aside>
-          {children}
+        <section className="w-full h-screen flex flex-col">
+          <header className="w-full bg-blue-950">Admin Header</header>
+          <section>
+            <aside>Sidebar</aside>
+            {children}
+          </section>
+          <footer>Admin Footer</footer>
         </section>
       </body>
-      <footer>Admin Footer</footer>
     </html>
   );
 }

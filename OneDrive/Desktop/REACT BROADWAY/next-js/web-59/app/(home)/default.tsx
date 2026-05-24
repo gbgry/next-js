@@ -11,6 +11,13 @@ export default function Home() {
           aperiam ullam. Enim reprehenderit illo quisquam assumenda! Aliquid
           nisi quisquam velit deserunt.
         </p>
+
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta fugit
+          nemo odio ex aliquid nam quasi et iusto incidunt omnis doloremque
+          perferendis, atque voluptas. Repellat neque similique incidunt tempora
+          vero?
+        </p>
       </div>
     </>
   );

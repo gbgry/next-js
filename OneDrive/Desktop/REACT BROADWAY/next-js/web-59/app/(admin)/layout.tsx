@@ -33,13 +33,12 @@ export default function AdminLayout({
               </div>
             </section>
           </header>
-          
-          <section>
-            <aside>Sidebar</aside>
-            {children}
+
+          <section className="flex w-full h-full">
+            <aside className="w-1/5 bg-gray-200 p-7">Sidebar</aside>
+            <section className="w-4/5">{children}</section>
           </section>
-          
-          
+
           <footer>Admin Footer</footer>
         </section>
       </body>

@@ -34,18 +34,18 @@ import React from "react";
 //   );
 // }
 
-import "./globals.css"
+import "../globals.css";
 import { Roboto, Roboto_Mono } from "next/font/google";
 import { Metadata } from "next";
 import Header from "@/components/header/Header";
 
 const Sans = Roboto({
-  variable: "--font-custom-sans"
-})
+  variable: "--font-custom-sans",
+});
 
 const FontMono = Roboto_Mono({
-  variable: "--font-custom-mono"
-})
+  variable: "--font-custom-mono",
+});
 
 export const metadata: Metadata = {
   title: "Corporate || Home page",
@@ -54,25 +54,28 @@ export const metadata: Metadata = {
     title: "Corporate || HomePage",
     description: "This is home page for Corporate website",
     images: [""],
-    type: "website"
+    type: "website",
   },
   twitter: {
     title: "Corporate || Home Page",
     description: "This is homepage for Corporate website",
     images: [""],
-    card: "summary_large_image"
+    card: "summary_large_image",
+  },
+};
 
-  }
-}
-
-export default function RootLayout({children}: Readonly<{children: React.ReactNode}>){
-  return(
-    <html className= {`${Sans.variable} ${FontMono.variable} antialiased h-full`} >
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html
+      className={`${Sans.variable} ${FontMono.variable} antialiased h-full`}
+    >
       <body>
         {/* <p className="bg-black text-background">test text</p> */}
         <Header />
         {children}
       </body>
     </html>
-  )
+  );
 }

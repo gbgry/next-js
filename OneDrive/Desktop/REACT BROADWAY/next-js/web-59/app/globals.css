@@ -3,6 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #051038;
+
 }
 
 @theme inline {
@@ -10,6 +12,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-custom-sans);
   --font-mono: var(--font-custom-mono);
+  --color-primary: var(--primary);
 }
 
 /* :root {

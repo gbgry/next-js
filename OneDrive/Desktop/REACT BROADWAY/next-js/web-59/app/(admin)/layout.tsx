@@ -3,6 +3,8 @@ import "../globals.css";
 import { Poppins } from "next/font/google";
 import { Metadata } from "next";
 
+import Image from "next/image";
+
 const PoppinsSans = Poppins({
   variable: "--font-custom-sans",
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
@@ -21,11 +23,23 @@ export default function AdminLayout({
     <html className={`${PoppinsSans.variable} antialiased h-full`}>
       <body>
         <section className="w-full h-screen flex flex-col">
-          <header className="w-full bg-blue-950">Admin Header</header>
+          <header className="w-full bg-gray-100 shadow p-3">
+            <section className="mx-10 flex justify-between items-center">
+              <div>
+                <Image src={"/logo.svg"} width={80} height={80} alt="logo" />
+              </div>
+              <div>
+                <p>Sandesh Bhattrai</p>
+              </div>
+            </section>
+          </header>
+          
           <section>
             <aside>Sidebar</aside>
             {children}
           </section>
+          
+          
           <footer>Admin Footer</footer>
         </section>
       </body>

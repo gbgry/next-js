@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-// import "../globals.css";
+import "../globals.css";
 import { Poppins } from "next/font/google";
 import { Metadata } from "next";
 

@@ -2,5 +2,16 @@ import Header from "@/header/Header";
 import Image from "next/image";
 
 export default function Home() {
-  return <></>;
+  return (
+    <>
+      <div className="flex flex-col gap-5">
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. In
+          voluptatum incidunt ipsam ad molestiae voluptas minus aliquam ut,
+          aperiam ullam. Enim reprehenderit illo quisquam assumenda! Aliquid
+          nisi quisquam velit deserunt.
+        </p>
+      </div>
+    </>
+  );
 }

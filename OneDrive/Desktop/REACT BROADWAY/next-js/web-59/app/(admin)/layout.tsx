@@ -1,5 +1,19 @@
 import { ReactNode } from "react";
+
 import "../globals.css";
+import { Poppins } from "next/font/google";
+import { Metadata } from "next";
+
+const PoppinsSans = Poppins({
+  variable: "--font-custom-sans",
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: "Admin Dashboard || Corporate Web",
+  description: "This is admin dashboard for a web profile",
+};
 
 export default function AdminLayout({
   children,
@@ -13,9 +27,7 @@ export default function AdminLayout({
           {children}
         </section>
       </body>
-      <footer>
-        Admin Footer
-      </footer>
+      <footer>Admin Footer</footer>
     </html>
   );
 }

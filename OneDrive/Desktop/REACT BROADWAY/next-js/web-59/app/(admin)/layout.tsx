@@ -1,6 +1,5 @@
 import { ReactNode } from "react";
-
-import "../globals.css";
+// import "../globals.css";
 import { Poppins } from "next/font/google";
 import { Metadata } from "next";
 
@@ -19,7 +18,7 @@ export default function AdminLayout({
   children,
 }: Readonly<{ children: ReactNode }>) {
   return (
-    <html>
+    <html className={`${PoppinsSans.variable} antialiased h-full`}>
       <body>
         <header>Admin Header</header>
         <section>

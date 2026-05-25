@@ -31,7 +31,7 @@ export default function AdminLayout({
           <section className="flex w-full h-full">
             <AdminSidebar />
 
-            <section className="w-4/5 m-5 rounded-md overflow-y-scroll bg-gray-100 p-5">
+            <section className="w-full m-5 rounded-md overflow-y-scroll bg-gray-100 p-5">
               {children}
             </section>
           </section>

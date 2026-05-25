@@ -69,7 +69,7 @@ const adminFeatures: Array<IAdminMenuFeature> = [
 export default function AdminSidebar() {
   return (
     <>
-      <aside className=" bg-gray-200 p-7">
+      <aside className="hidden lg:block lg:w-1/5 bg-gray-200 p-7">
         <ul className="w-full">
           {adminFeatures &&
             adminFeatures.map((row: IAdminMenuFeature) => (

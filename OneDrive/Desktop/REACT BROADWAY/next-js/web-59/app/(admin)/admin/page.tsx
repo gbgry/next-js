@@ -1,14 +1,20 @@
 export default function AdminDashboard() {
   return (
     <>
-      <div className="flex flex-col gap-5">
-        <p className="font-sans">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore
-          rerum nesciunt necessitatibus praesentium assumenda iure deleniti
-          tenetur distinctio molestias minus pariatur, ipsam nam eos numquam
-          ducimus? Nisi ipsam autem temporibus.
-        </p>
-      </div>
+      <section className="flex flex-col lg:flex-row w-full gap-5">
+        <div className="w-full border bg-red-900 p-5 rounded-lg border-red-950 text-white items-center  font-extrabold">
+          User KPI
+        </div>
+        <div className="w-full border bg-red-900 p-5 rounded-lg border-red-950 text-white items-center font-extrabold">
+          Products KPI
+        </div>
+        <div className="w-full border bg-red-900 p-5 rounded-lg border-red-950 text-white items-center font-extrabold">
+          Orders KPI
+        </div>
+        <div className="w-full border bg-red-900 p-5 rounded-lg border-red-950 text-white items-center  font-extrabold">
+          Revenue KPI
+        </div>
+      </section>
     </>
   );
 }

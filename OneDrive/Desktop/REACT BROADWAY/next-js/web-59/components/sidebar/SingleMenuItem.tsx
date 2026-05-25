@@ -1,6 +1,7 @@
 import Link from "next/link";
+import { type IAdminMenuFeature } from "./SidebarContract";
 
-export const SingleMenuItem = () => {
+export const SingleMenuItem = ({ row }: Readonly<{row: IAdminMenuFeature}>) => {
   return (
     <>
       <li

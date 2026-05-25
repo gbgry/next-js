@@ -1,12 +1,8 @@
 import Link from "next/link";
 import React from "react";
 
-export interface IAdminMenuFeature {
-  icon: React.ReactNode;
-  label: string;
-  url: string;
-  children: null;
-}
+import { type IAdminMenuFeature } from "./SidebarContract";
+import { SingleMenuItem } from "./SingleMenuItem";
 
 const adminFeatures: Array<IAdminMenuFeature> = [
   { icon: <>Icon</>, label: "Dashboard", url: "/admin", children: null },
@@ -37,19 +33,15 @@ const adminFeatures: Array<IAdminMenuFeature> = [
 
 export default function AdminSidebar() {
   return (
-    <aside className="w-1/5 bg-gray-200 p-7">
-      <ul className="w-full">
-        {adminFeatures &&
-          adminFeatures.map((row: IAdminMenuFeature) => (
-            <li
-              className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center"
-              key={row.label}
-            >
-              {row.icon}
-              <Link href={row.url}>{row.label}</Link>
-            </li>
-          ))}
-      </ul>
-    </aside>
+    <>
+      <aside className="w-1/5 bg-gray-200 p-7">
+        <ul className="w-full">
+          {adminFeatures &&
+            adminFeatures.map((row: IAdminMenuFeature) => (
+           <SingleMenuItem row={row} key={row.label}/>
+            ))}
+        </ul>
+      </aside>
+    </>
   );
 }

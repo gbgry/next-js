@@ -4,6 +4,7 @@ import { Poppins } from "next/font/google";
 import { Metadata } from "next";
 
 import Image from "next/image";
+import Link from "next/link";
 
 const PoppinsSans = Poppins({
   variable: "--font-custom-sans",
@@ -35,7 +36,34 @@ export default function AdminLayout({
           </header>
 
           <section className="flex w-full h-full">
-            <aside className="w-1/5 bg-gray-200 p-7">Sidebar</aside>
+            <aside className="w-1/5 bg-gray-200 p-7">
+              <ul className="w-full bg-white">
+                <li>
+                  <Link href={"/admin"}>Dashboard</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/categories"}>Categories</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/brands"}>Brands</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/users"}>Users</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/orders"}>Orders</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/payments"}>Invoices</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/offers"}>Offers</Link>
+                </li>
+                <li>
+                  <Link href={"/admin/pages"}>Pages</Link>
+                </li>
+              </ul>
+            </aside>
             <section className="w-4/5">{children}</section>
           </section>
 

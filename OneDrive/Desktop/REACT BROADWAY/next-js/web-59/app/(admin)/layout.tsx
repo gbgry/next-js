@@ -38,28 +38,36 @@ export default function AdminLayout({
           <section className="flex w-full h-full">
             <aside className="w-1/5 bg-gray-200 p-7">
               <ul className="w-full bg-white">
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin"}>Dashboard</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/categories"}>Categories</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/brands"}>Brands</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/users"}>Users</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/orders"}>Orders</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/payments"}>Invoices</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/offers"}>Offers</Link>
                 </li>
-                <li>
+                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
+                  icon
                   <Link href={"/admin/pages"}>Pages</Link>
                 </li>
               </ul>

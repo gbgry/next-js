@@ -6,6 +6,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import AdminHeader from "@/components/header/AdminHeader";
+import AdminSidebar from "@/components/sidebar/AdminSidebar";
 
 const PoppinsSans = Poppins({
   variable: "--font-custom-sans",
@@ -25,45 +26,11 @@ export default function AdminLayout({
     <html className={`${PoppinsSans.variable} antialiased h-full`}>
       <body>
         <section className="w-full h-screen flex flex-col">
-         <AdminHeader />
+          <AdminHeader />
 
           <section className="flex w-full h-full">
-            <aside className="w-1/5 bg-gray-200 p-7">
-              <ul className="w-full bg-white">
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin"}>Dashboard</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/categories"}>Categories</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/brands"}>Brands</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/users"}>Users</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/orders"}>Orders</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/payments"}>Invoices</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/offers"}>Offers</Link>
-                </li>
-                <li className="w-full bg-white rounded-md p-3 my-3 flex gap-3 items-center">
-                  icon
-                  <Link href={"/admin/pages"}>Pages</Link>
-                </li>
-              </ul>
-            </aside>
+            <AdminSidebar />
+
             <section className="w-4/5 m-5 rounded-md overflow-y-scroll bg-gray-100 p-5">
               {children}
             </section>

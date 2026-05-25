@@ -5,6 +5,7 @@ import { Metadata } from "next";
 
 import Image from "next/image";
 import Link from "next/link";
+import AdminHeader from "@/components/header/AdminHeader";
 
 const PoppinsSans = Poppins({
   variable: "--font-custom-sans",
@@ -24,16 +25,7 @@ export default function AdminLayout({
     <html className={`${PoppinsSans.variable} antialiased h-full`}>
       <body>
         <section className="w-full h-screen flex flex-col">
-          <header className="w-full bg-gray-100 shadow p-3">
-            <section className="mx-10 flex justify-between items-center">
-              <div>
-                <Image src={"/logo.svg"} width={80} height={80} alt="logo" />
-              </div>
-              <div>
-                <p>Sandesh Bhattrai</p>
-              </div>
-            </section>
-          </header>
+         <AdminHeader />
 
           <section className="flex w-full h-full">
             <aside className="w-1/5 bg-gray-200 p-7">

@@ -72,10 +72,14 @@ export default function AdminLayout({
                 </li>
               </ul>
             </aside>
-            <section className="w-4/5">{children}</section>
+            <section className="w-4/5 m-5 rounded-md overflow-y-scroll bg-gray-100 p-5">
+              {children}
+            </section>
           </section>
 
-          <footer>Admin Footer</footer>
+          <footer className="w-full bg-gray-100 flex p-3 items-center justify-center">
+            Admin Footer
+          </footer>
         </section>
       </body>
     </html>

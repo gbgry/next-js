@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Header() {
   return (
@@ -7,7 +8,8 @@ export default function Header() {
         <section className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
           <div className="w-25">
             {/* <img src="https://placehold.co/100x100" alt="" /> */}
-            <Image
+            <Link href={"/"}>
+             <Image
               src={
                 "https://broadwayinfosys.com/uploads/logo/1761457465_63567.svg"
               }
@@ -17,6 +19,8 @@ export default function Header() {
               className="w-full h-auto"
               loading="eager"
             />
+            </Link>
+           
           </div>
           <nav>menu</nav>
           <nav>auth</nav>

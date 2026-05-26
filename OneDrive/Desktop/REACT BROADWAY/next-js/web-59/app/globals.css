@@ -4,7 +4,7 @@
   --background: #ffffff;
   --foreground: #171717;
   --primary: #051038;
-
+  --secondary: #ff3f00;
 }
 
 @theme inline {
@@ -13,6 +13,10 @@
   --font-sans: var(--font-custom-sans);
   --font-mono: var(--font-custom-mono);
   --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+
+
+  --color-secondary-50: #ffede8;
 }
 
 /* :root {

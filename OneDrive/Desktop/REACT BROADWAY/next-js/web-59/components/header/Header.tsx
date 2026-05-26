@@ -5,7 +5,31 @@ export default function Header() {
   return (
     <>
       <header className="w-full bg-white shadow-lg">
-        <section className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
+        <section className="w-full bg-blue-50">
+          <div className="w-full px-5 py-2 xl:max-w-7xl xl:mx-auto flex items-center justify-end">
+            <nav>
+              <ul className="flex gap-7">
+                <li>
+                  <Link
+                    className="text-sm font-medium hover:underline hover:bg-amber-800 bg-secondary text-secondary-50 p-1 px-5 rounded-lg"
+                    href={"/login"}
+                  >
+                    Login
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    className="text-sm font-medium hover:underline hover:bg-amber-800 bg-secondary text-secondary-50 p-1 px-5 rounded-lg"
+                    href={"/register"}
+                  >
+                    Register
+                  </Link>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </section>
+        <div className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
           <div className="w-25">
             {/* <img src="https://placehold.co/100x100" alt="" /> */}
             <Link href={"/"}>
@@ -22,7 +46,7 @@ export default function Header() {
             </Link>
           </div>
           <nav>
-            <ul className="flex gap-5">
+            <ul className="flex gap-7">
               <li>
                 <Link
                   className="text-lg font-semibold text-indigo-950 hover:underline hover:text-indigo-800"
@@ -73,8 +97,7 @@ export default function Header() {
               </li>
             </ul>
           </nav>
-          <nav>auth</nav>
-        </section>
+        </div>
       </header>
     </>
   );

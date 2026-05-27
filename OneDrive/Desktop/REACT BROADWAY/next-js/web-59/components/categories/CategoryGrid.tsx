@@ -36,7 +36,7 @@ export default function HomeCategoryGrid() {
             </li>
 
             <li>
-              <a
+              <Link
                 href="/category/festive-and-traditional"
                 className="block bg-gray-200 hover:scale-105 transition duration-500 p-3 rounded-md shadow-lg overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               >
@@ -54,11 +54,11 @@ export default function HomeCategoryGrid() {
                   </h3>
                   <p className="text-xs mt-1 text-slate-600">Fresh looks</p>
                 </div>
-              </a>
+              </Link>
             </li>
 
             <li>
-              <a
+              <Link
                 href="/category/casual-everyday-wear"
                 className="block bg-gray-200 hover:scale-105 transition duration-500 p-3 rounded-md shadow-lg overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               >
@@ -76,7 +76,7 @@ export default function HomeCategoryGrid() {
                   </h3>
                   <p className="text-xs mt-1 text-slate-600">Up to 30% off</p>
                 </div>
-              </a>
+              </Link>
             </li>
 
             <li>

@@ -1,3 +1,11 @@
+import { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata= {
+    title: "Category Detail of .... || Ecommerce Page",
+    description: "All the products listing from some category Detail"
+}
+
 export default function CategoryDetail() {
   return (
     <>
@@ -22,8 +30,8 @@ export default function CategoryDetail() {
 
             <ul className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
               <li className="bg-gray-50 transition-all duration-300 relative rounded-md hover:shadow-lg">
-                <a
-                  href="#"
+                <Link
+                  href="/product/hp-polycarbonate-laptop-15s-amd-15.6-iinch-39-6cm"
                   className="block focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
                 >
                   <div className="w-full aspect-8/6 p-4 pb-0">
@@ -112,7 +120,7 @@ export default function CategoryDetail() {
                       </p>
                     </div>
                   </div>
-                </a>
+                </Link>
               </li>
 
               <li className="bg-gray-50 transition-all duration-300 relative rounded-md hover:shadow-lg">

@@ -1,4 +1,3 @@
-'use client'
 import { Metadata } from "next";
 import Link from "next/link";
 
@@ -7,16 +6,25 @@ import Link from "next/link";
 //     description: "All the products listing from some category Detail"
 // }
 
-export const generateMetadata = async(): Promise<Metadata> => {
-    const slug="";
+export const generateMetadata = async ({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> => {
+  const paramData = await params;
 
   return {
-    title: "Category Detail of .... || Ecommerce Page",
+    title: `Category Detail of ${paramData?.slug} || Ecommerce Page`,
     description: "All the products listing from some category Detail",
-  } as Metadata
+  } as Metadata;
 };
 
-export default function CategoryDetail() {
+export default async function CategoryDetail({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const paramData = await params;
   return (
     <>
       <section>
@@ -30,7 +38,7 @@ export default function CategoryDetail() {
                 id="products-heading"
                 className="text-2xl font-bold text-slate-900"
               >
-                Top Laptops
+               Category Detail of: <em>"{paramData.slug}"</em>
               </h2>
               <p className="text-base text-slate-600 mt-4">
                 Explore the most popular and high-performance laptops available

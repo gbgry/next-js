@@ -1,10 +1,20 @@
+'use client'
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata= {
+// export const metadata: Metadata= {
+//     title: "Category Detail of .... || Ecommerce Page",
+//     description: "All the products listing from some category Detail"
+// }
+
+export const generateMetadata = async(): Promise<Metadata> => {
+    const slug="";
+
+  return {
     title: "Category Detail of .... || Ecommerce Page",
-    description: "All the products listing from some category Detail"
-}
+    description: "All the products listing from some category Detail",
+  } as Metadata
+};
 
 export default function CategoryDetail() {
   return (

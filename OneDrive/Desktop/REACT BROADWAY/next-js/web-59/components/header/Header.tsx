@@ -30,7 +30,7 @@ export default function Header() {
           </div>
         </section>
         <div className="w-full p-5 xl:max-w-7xl xl:mx-auto flex items-center justify-between">
-          <div className="w-25">
+          <div className="w-30">
             {/* <img src="https://placehold.co/100x100" alt="" /> */}
             <Link href={"/"}>
               <Image
@@ -45,7 +45,7 @@ export default function Header() {
               />
             </Link>
           </div>
-          <nav>
+          <nav className="hidden lg:block">
             <ul className="flex gap-7">
               <li>
                 <Link

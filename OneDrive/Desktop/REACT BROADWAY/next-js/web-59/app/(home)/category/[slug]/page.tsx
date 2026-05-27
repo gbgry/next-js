@@ -988,7 +988,7 @@ const productList = {
   total: 16,
   skip: 0,
   limit: 16,
-}
+};
 
 export const generateMetadata = async ({
   params,
@@ -997,7 +997,6 @@ export const generateMetadata = async ({
 }): Promise<Metadata> => {
   const paramData = await params;
   //data fetch
- ;
   return {
     title: `Category Detail of ${paramData?.slug} || Ecommerce Page`,
     description: "All the products listing from some category Detail",
@@ -1032,17 +1031,20 @@ export default async function CategoryDetail({
             </div>
 
             <ul className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
-              {productList  &&
+              {productList &&
                 productList.products.map((prod) => (
-                  <li key={prod.id} className="bg-gray-50 transition-all duration-300 relative rounded-md hover:shadow-lg">
+                  <li
+                    key={prod.id}
+                    className="bg-gray-50 transition-all duration-300 relative rounded-md hover:shadow-lg"
+                  >
                     <Link
-                      href="/product/hp-polycarbonate-laptop-15s-amd-15.6-iinch-39-6cm"
+                      href={`/product/${prod.id}`}
                       className="block focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
                     >
                       <div className="w-full aspect-8/6 p-4 pb-0">
                         <img
-                          src="https://readymadeui.com/images/laptop2.webp"
-                          alt="HP Polycarbonate Laptop 15S"
+                          src={prod.thumbnail}
+                          alt={prod.title}
                           className="w-full h-full object-contain object-bottom"
                         />
                       </div>
@@ -1051,8 +1053,7 @@ export default async function CategoryDetail({
                         <hr className="border-slate-300 mb-6" />
                         <div>
                           <h3 className="text-base text-slate-900 font-semibold leading-relaxed">
-                            HP Polycarbonate Laptop 15S, AMD, 15.6-IInch (39.6
-                            Cm)
+                           {prod.title}
                           </h3>
                           <p className="text-base text-slate-600 font-semibold mt-4">
                             $600

@@ -49,10 +49,10 @@ export default function LoginForm() {
         </div>
 
         <div className="flex items-center gap-3">
-          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-105 bg-red-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-red-700">
+          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-102 duration-500 bg-red-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-red-700">
             Cancel
           </button>
-          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-105 bg-teal-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-teal-700">
+          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-102 duration-500 bg-teal-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-teal-700">
             Login
           </button>
         </div>

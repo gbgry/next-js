@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function LoginForm() {
   return (
     <>
@@ -18,9 +20,41 @@ export default function LoginForm() {
               type="text"
               name="username"
               id="username"
-              className="w-full p-2 border border-gray-400 rounded-md"
+              className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
             />
           </div>
+        </div>
+
+        <div className="flex items-center">
+          <label htmlFor="password" className="w-1/3 font-semibold text-lg">
+            Password:
+          </label>
+          <div className="w-2/3">
+            <input
+              type="password"
+              name="password"
+              id="password"
+              className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
+            />
+          </div>
+        </div>
+
+        <div className="flex items-center justify-end">
+          <Link
+            className="text-sm italic text-teal-900 underline hover:text-teal-700 transition duration-300"
+            href={"/forget-password"}
+          >
+            Forget Password?
+          </Link>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-105 bg-red-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-red-700">
+            Cancel
+          </button>
+          <button className="font-semibold text-lg cursor-pointer hover:underline transition hover:scale-105 bg-teal-800 p-2 w-full flex rounded-md items-center justify-center text-white hover:bg-teal-700">
+            Login
+          </button>
         </div>
       </form>
     </>

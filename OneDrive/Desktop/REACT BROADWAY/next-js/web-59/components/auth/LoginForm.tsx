@@ -57,6 +57,18 @@ export default function LoginForm() {
           </button>
         </div>
       </form>
+
+      <div className="flex w-full items-center justify-center">
+        <span>OR</span>
+      </div>
+      <div className="flex w-full">
+        <Link
+          className="w-full flex items-center justify-center rounded-full p-2 border border-teal-800 text-lg font-medium hover:underline hover:border-teal-700 hover:scale-103 transition duration-500 text-teal-900"
+          href={"/register"}
+        >
+          Don't have account?
+        </Link>
+      </div>
     </>
   );
 }

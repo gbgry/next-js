@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function LoginPage() {
   return (
     <>
-      <section className="flex max-w-5xl mx-auto my-10 bg-white p-5 shadow-lg rounded-md">
+      <section className="flex flex-col gap-5 max-w-5xl mx-auto my-10 bg-white p-5 shadow-lg rounded-md">
         <LoginForm/>
       </section>
     </>

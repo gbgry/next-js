@@ -15,12 +15,12 @@ export default function HomeCategoryGrid() {
           <ul className="grid gap-4 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 sm:gap-6">
             <li>
               <Link
-                href="/category/ethnic-wear"
+                href="/category/smartphones"
                 className="block bg-gray-200 hover:scale-105 transition duration-500 p-3 rounded-md shadow-lg overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               >
                 <div className="aspect-square rounded-full overflow-hidden mx-auto">
                   <img
-                    src="https://readymadeui.com/images/fashion-img-1.webp"
+                    src="https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp"
                     alt="Ethnic Wear clothing"
                     className="h-full w-full object-cover object-top"
                   />
@@ -28,7 +28,7 @@ export default function HomeCategoryGrid() {
 
                 <div className="mt-4 text-center">
                   <h3 className="text-slate-900 text-sm font-semibold">
-                    Ethnic Wear
+                  Smart Phones
                   </h3>
                   <p className="text-xs mt-1 text-slate-600">Up to 40% off</p>
                 </div>

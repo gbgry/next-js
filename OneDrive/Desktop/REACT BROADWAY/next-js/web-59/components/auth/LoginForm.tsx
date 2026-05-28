@@ -1,6 +1,29 @@
+"use client";
 import Link from "next/link";
+import { useForm } from "react-hook-form";
+import { z } from "zod";
+import { zodResolver } from "@hookform/resolvers/zod"
+
+const LoginDTO = z.object({
+username: z.string().nonempty("Username is required"),
+password: z.string().nonempty("Password is required")
+})
+
+type CredentialType=z.infer<typeof LoginDTO>
 
 export default function LoginForm() {
+  const {
+    control,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<CredentialType>({
+    defaultValues: {username: "", password: ""},
+    resolver: zodResolver(LoginDTO)
+  });
+
+  const submitEvent= (data: CredentialType) =>{
+
+  }
   return (
     <>
       <form action="" className="w-full flex flex-col gap-5 p-5">
@@ -17,7 +40,7 @@ export default function LoginForm() {
           </label>
           <div className="w-2/3">
             <input
-              type="text"
+              type="number"
               name="username"
               id="username"
               className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"

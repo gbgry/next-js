@@ -37,20 +37,20 @@ export default function HomeCategoryGrid() {
 
             <li>
               <Link
-                href="/category/festive-and-traditional"
+                href="/category/beauty"
                 className="block bg-gray-200 hover:scale-105 transition duration-500 p-3 rounded-md shadow-lg overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               >
                 <div className="aspect-square rounded-full overflow-hidden mx-auto">
                   <img
                     src="https://readymadeui.com/images/fashion-img-2.webp"
-                    alt="Festive & Traditional outfits"
+                    alt="Beauty Products"
                     className="h-full w-full object-cover object-top"
                   />
                 </div>
 
                 <div className="mt-4 text-center">
                   <h3 className="text-slate-900 text-sm font-semibold">
-                    Festive & Traditional
+                  Beauty Products
                   </h3>
                   <p className="text-xs mt-1 text-slate-600">Fresh looks</p>
                 </div>

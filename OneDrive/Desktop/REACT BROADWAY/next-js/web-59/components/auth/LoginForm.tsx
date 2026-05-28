@@ -1,15 +1,15 @@
 "use client";
 import Link from "next/link";
-import { useForm } from "react-hook-form";
+import { Controller, useForm } from "react-hook-form";
 import { z } from "zod";
-import { zodResolver } from "@hookform/resolvers/zod"
+import { zodResolver } from "@hookform/resolvers/zod";
 
 const LoginDTO = z.object({
-username: z.string().nonempty("Username is required"),
-password: z.string().nonempty("Password is required")
-})
+  username: z.string().nonempty("Username is required"),
+  password: z.string().nonempty("Password is required"),
+});
 
-type CredentialType=z.infer<typeof LoginDTO>
+type CredentialType = z.infer<typeof LoginDTO>;
 
 export default function LoginForm() {
   const {
@@ -17,16 +17,19 @@ export default function LoginForm() {
     handleSubmit,
     formState: { errors },
   } = useForm<CredentialType>({
-    defaultValues: {username: "", password: ""},
-    resolver: zodResolver(LoginDTO)
+    defaultValues: { username: "", password: "" },
+    resolver: zodResolver(LoginDTO),
   });
 
-  const submitEvent= (data: CredentialType) =>{
-
-  }
+  const submitEvent = (data: CredentialType) => {
+    console.log(data);
+  };
   return (
     <>
-      <form action="" className="w-full flex flex-col gap-5 p-5">
+      <form
+        onSubmit={handleSubmit(submitEvent)}
+        className="w-full flex flex-col gap-5 p-5"
+      >
         <div className="flex flex-col">
           <h1 className="text-4xl font-semibold text-indigo-900">Sign In!</h1>
           <p className="italic text-sm text-amber-800">
@@ -39,11 +42,23 @@ export default function LoginForm() {
             Username or email
           </label>
           <div className="w-2/3">
-            <input
-              type="number"
+            <Controller
+              control={control}
               name="username"
-              id="username"
-              className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
+              render={({ field }) => {
+                return (
+                  <>
+                    <input
+                      type="text"
+                      {...field}
+                      className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
+                    />
+                    <span className="text-sm text-red-700 italic">
+                      {errors?.username?.message}
+                    </span>
+                  </>
+                );
+              }}
             />
           </div>
         </div>
@@ -53,11 +68,23 @@ export default function LoginForm() {
             Password:
           </label>
           <div className="w-2/3">
-            <input
-              type="password"
+            <Controller
+              control={control}
               name="password"
-              id="password"
-              className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
+              render={({ field }) => {
+                return (
+                  <>
+                    <input
+                      type="password"
+                      {...field}
+                      className="w-full p-2 border border-gray-400 rounded-md bg-gray-50 shadow"
+                    />
+                    <span className="text-sm text-red-700 italic">
+                      {errors?.password?.message}
+                    </span>
+                  </>
+                );
+              }}
             />
           </div>
         </div>

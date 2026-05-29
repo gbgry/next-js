@@ -3,13 +3,9 @@ import Link from "next/link";
 import { Controller, useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { type CredentialType, LoginDTO } from "../lib/types/AuthType";
 
-const LoginDTO = z.object({
-  username: z.string().nonempty("Username is required"),
-  password: z.string().nonempty("Password is required"),
-});
 
-type CredentialType = z.infer<typeof LoginDTO>;
 
 export default function LoginForm() {
   const {

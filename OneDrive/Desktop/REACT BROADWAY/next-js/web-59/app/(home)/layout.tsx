@@ -38,6 +38,7 @@ import "../globals.css";
 import { Roboto, Roboto_Mono } from "next/font/google";
 import { Metadata } from "next";
 import Header from "@/components/header/Header";
+import AuthProvider from "@/components/lib/provider/AuthProvider";
 
 const Sans = Roboto({
   variable: "--font-custom-sans",
@@ -73,8 +74,10 @@ export default function RootLayout({
     >
       <body>
         {/* <p className="bg-black text-background">test text</p> */}
-        <Header />
-        {children}
+        <AuthProvider>
+          <Header />
+          {children}
+        </AuthProvider>
       </body>
     </html>
   );

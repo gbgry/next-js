@@ -4,6 +4,8 @@ import { Controller, useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { type CredentialType, LoginDTO } from "../lib/types/AuthType";
+import AuthContext from "../lib/context/AuthContext";
+import { useContext } from "react";
 
 export default function LoginForm() {
   const {
@@ -15,8 +17,11 @@ export default function LoginForm() {
     resolver: zodResolver(LoginDTO),
   });
 
-  const submitEvent = (data: CredentialType) => {
-    console.log(data);
+  const {login} = useContext(AuthContext)
+
+
+  const submitEvent = async(data: CredentialType) => {
+   const loggedInUser = await login(data)
   };
   return (
     <>

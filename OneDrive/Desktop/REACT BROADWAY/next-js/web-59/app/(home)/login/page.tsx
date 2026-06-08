@@ -1,4 +1,5 @@
 import LoginForm from "@/components/auth/LoginForm";
+import AuthProvider from "@/components/lib/provider/AuthProvider";
 import Header from "@/header/Header";
 import { Metadata } from "next";
 
@@ -11,7 +12,10 @@ export default function LoginPage() {
   return (
     <>
       <section className="flex flex-col gap-5 max-w-5xl mx-auto my-10 bg-white p-5 shadow-lg rounded-md">
-        <LoginForm/>
+        <AuthProvider>
+          <LoginForm/>
+        </AuthProvider>
+        
       </section>
     </>
   );

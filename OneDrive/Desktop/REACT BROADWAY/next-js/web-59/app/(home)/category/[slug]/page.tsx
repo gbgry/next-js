@@ -26,7 +26,7 @@ export default async function CategoryDetail({
   const paramData = await params;
 
   const response = await fetch(
-    "https://dummyjson.com/products/category/" + paramData.slug
+    "https://dummyjson.com/products/category/" + paramData.slug,
   );
   const productList = await response.json();
 

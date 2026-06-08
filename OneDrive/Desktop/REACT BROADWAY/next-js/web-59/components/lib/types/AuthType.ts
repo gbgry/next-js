@@ -7,20 +7,19 @@ export const LoginDTO = z.object({
 
 export type CredentialType = z.infer<typeof LoginDTO>;
 
-export interface IUserDetail{
-    id: number,
-    firstname: string,
-    maidenName: string,
-    lastName: string,
-    username: string,
-    email: string,
-    role: string,
-    image: string
+export interface IUserDetail {
+  id: number;
+  firstname: string;
+  maidenName: string;
+  lastName: string;
+  username: string;
+  email: string;
+  role: string;
+  image: string;
 }
 
 export interface IAuthContext {
-    loggedInUser: null | IUserDetail,
-    login(credential: CredentialType): Promise <void | IUserDetail>,
-    getLoggedInUser(): Promise<void | IUserDetail>
-
+  loggedInUser: undefined | IUserDetail;
+  login(credential: CredentialType): Promise<void | IUserDetail>;
+  getLoggedInUser(): Promise<void | IUserDetail>;
 }

@@ -11,6 +11,7 @@ export default function AuthProvider({
     credentials: CredentialType,
   ): Promise<void | IUserDetail> => {
     //LOGIN LOGIC
+    console.log("Context:", credentials);
   };
 
   const getLoggedInUser = async (): Promise<void | IUserDetail> => {

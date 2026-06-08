@@ -11,7 +11,20 @@ export default function AuthProvider({
     credentials: CredentialType,
   ): Promise<void | IUserDetail> => {
     //LOGIN LOGIC
-    console.log("Context:", credentials);
+  try{
+    const response = await fetch(`https://dummyjson.com/auth/login`,{
+        method:"POST",
+        body: JSON.stringify(credentials),
+        headers: {
+            "Content-Type": "application/json"
+        }
+
+    })
+    const loginResponse = await response.json()
+    console.log(loginResponse)
+  } catch(exception){
+    console.log(exception)
+  }
   };
 
   const getLoggedInUser = async (): Promise<void | IUserDetail> => {

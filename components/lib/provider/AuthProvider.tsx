@@ -2,6 +2,7 @@
 import { ReactNode, useState } from "react";
 import AuthContext from "../context/AuthContext";
 import { CredentialType, IUserDetail } from "../types/AuthType";
+import axiosInstance from "../services/apiclient";
 
 export default function AuthProvider({
   children,
@@ -12,16 +13,18 @@ export default function AuthProvider({
   ): Promise<void | IUserDetail> => {
     //LOGIN LOGIC
   try{
-    const response = await fetch(`https://dummyjson.com/auth/login`,{
-        method:"POST",
-        body: JSON.stringify(credentials),
-        headers: {
-            "Content-Type": "application/json"
-        }
+    // const response = await fetch(`https://dummyjson.com/auth/login`,{
+    //     method:"POST",
+    //     body: JSON.stringify(credentials),
+    //     headers: {
+    //         "Content-Type": "application/json"
+    //     }
 
-    })
-    const loginResponse = await response.json()
-    console.log(loginResponse)
+    // })
+    // const loginResponse = await response.json()
+    // console.log(loginResponse)
+
+    const loginResponse = await axiosInstance.post('/auth/login',credentials) as unknown as {accessToken: string};
   } catch(exception){
     console.log(exception)
   }

@@ -11,6 +11,9 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.4.0
         version: 5.4.0(react-hook-form@7.76.1(react@19.2.4))
+      axios:
+        specifier: ^1.17.0
+        version: 1.17.0
       lightbox.js-react:
         specifier: ^1.7.0
         version: 1.7.0(eslint@10.4.0(jiti@2.7.0))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -592,8 +595,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@1.16.1:
-    resolution: {integrity: sha512-caYkukvroVPO8KrzuJEb50Hm07KwfBZPEC3VeFHTsqWHvKTsy54hjJz9BS/cdaypROE2rH6xvm9mHX4fgWkr3A==}
+  axios@1.17.0:
+    resolution: {integrity: sha512-J8SwNxprqqpbfenehxWYXE7CW+wM1BB4w3+N+g+/Wx40xM4rsLrfPmHHxSWIxJLYDgSY/HqlFPIYb2/S3rxafw==}
 
   balanced-match@4.0.4:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
@@ -1654,7 +1657,7 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.16.1:
+  axios@1.17.0:
     dependencies:
       follow-redirects: 1.16.0
       form-data: 4.0.5
@@ -1960,7 +1963,7 @@ snapshots:
       '@react-hook/resize-observer': 2.0.2(react@19.2.4)
       '@types/file-saver': 2.0.7
       '@types/react-portal': 4.0.7
-      axios: 1.16.1
+      axios: 1.17.0
       embla-carousel-react: 8.6.0(react@19.2.4)
       exifr: 7.1.3
       framer-motion: 11.11.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4)

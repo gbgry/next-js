@@ -12,4 +12,6 @@ const axiosInstance = axios.create({
 
 // interceptor
 
+axiosInstance.interceptors.response.use((response)=>response.data)
+
 export default axiosInstance;

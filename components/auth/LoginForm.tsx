@@ -6,8 +6,10 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { type CredentialType, LoginDTO } from "../lib/types/AuthType";
 import AuthContext from "../lib/context/AuthContext";
 import { useContext } from "react";
+import { useRouter } from "next/navigation";
 
 export default function LoginForm() {
+  const router = useRouter();
   const {
     control,
     handleSubmit,
@@ -22,6 +24,8 @@ export default function LoginForm() {
 
   const submitEvent = async(data: CredentialType) => {
    const loggedInUser = await login(data)
+   console.log({loggedInUser})
+
   };
   return (
     <>

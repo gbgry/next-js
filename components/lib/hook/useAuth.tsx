@@ -3,5 +3,6 @@ import AuthContext from "../context/AuthContext";
 
 
 export const useAuth = () => {
-    const {login} = useContext(AuthContext);
+    const { loggedInUser, login, getLoggedInUser } = useContext(AuthContext);
+    return { loggedInUser, login, getLoggedInUser };
 }

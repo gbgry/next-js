@@ -24,7 +24,7 @@ export default function LoginForm() {
 
   const submitEvent = async(data: CredentialType) => {
    const loggedInUser = await login(data)
-   console.log({loggedInUser})
+   router.push("/admin")
 
   };
   return (

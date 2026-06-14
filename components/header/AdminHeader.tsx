@@ -1,5 +1,10 @@
+'use client'
+
 import Image from "next/image"
+import { useAuth } from "../lib/hook/useAuth";
 export default function AdminHeader(){
+  const {loggedInUser} = useAuth()
+  console.log({loggedInUser});
     return(
          <header className="w-full bg-gray-100 shadow p-3">
             <section className="mx-10 flex justify-between items-center">

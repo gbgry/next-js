@@ -1,5 +1,5 @@
 "use client";
-import { ReactNode, useState } from "react";
+import { ReactNode, useEffect, useState } from "react";
 import AuthContext from "../context/AuthContext";
 import { CredentialType, IUserDetail } from "../types/AuthType";
 import axiosInstance from "../services/apiclient";
@@ -9,6 +9,7 @@ export default function AuthProvider({
   children,
 }: Readonly<{ children: ReactNode }>) {
   const [loggedInUser, setLoggedInUser] = useState<undefined | IUserDetail>();
+  const [loading,setLoading] = useState<boolean>(true);
   const userLogin = async (
     credentials: CredentialType,
   ): Promise<void | IUserDetail> => {
@@ -36,7 +37,9 @@ export default function AuthProvider({
       });
       return await getLoggedInUser()
     } catch (exception) {
-      console.log(exception);
+      console.log("Get loggedInUser:",exception);
+    } finally{
+      setLoading(false)
     }
   };
 
@@ -54,6 +57,10 @@ export default function AuthProvider({
         console.log("GetLoggedInUser:", exception)
     }
   };
+
+  useEffect(()=>{
+    getLoggedInUser()
+  },[])
   return (
     <>
       <AuthContext.Provider

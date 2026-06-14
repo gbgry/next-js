@@ -9,7 +9,7 @@ export default function AuthProvider({
   children,
 }: Readonly<{ children: ReactNode }>) {
   const [loggedInUser, setLoggedInUser] = useState<undefined | IUserDetail>();
-  const [loading,setLoading] = useState<boolean>(true);
+  const [loading, setLoading] = useState<boolean>(true);
   const userLogin = async (
     credentials: CredentialType,
   ): Promise<void | IUserDetail> => {
@@ -35,41 +35,45 @@ export default function AuthProvider({
         sameSite: "Lax",
         expires: 1,
       });
-      return await getLoggedInUser()
+      return await getLoggedInUser();
     } catch (exception) {
-      console.log("Get loggedInUser:",exception);
-    } finally{
-      setLoading(false)
+      console.log("Get loggedInUser:", exception);
+    } finally {
+      setLoading(false);
     }
   };
 
   const getLoggedInUser = async (): Promise<void | IUserDetail> => {
     try {
       const token = Cookies.get("auAc_59");
-      const response = await axiosInstance.get("/auth/me",{
+      const response = (await axiosInstance.get("/auth/me", {
         headers: {
-            "Authorization": "Bearer" +token
-        }
-      }) as unknown as IUserDetail
-      setLoggedInUser(response)
-      return response
+          Authorization: "Bearer" + token,
+        },
+      })) as unknown as IUserDetail;
+      setLoggedInUser(response);
+      return response;
     } catch (exception) {
-        console.log("GetLoggedInUser:", exception)
+      console.log("GetLoggedInUser:", exception);
     }
   };
 
-  useEffect(()=>{
-    getLoggedInUser()
-  },[])
+  useEffect(() => {
+    getLoggedInUser();
+  }, []);
   return (
     <>
-      <AuthContext.Provider
-        value={{
-          loggedInUser: loggedInUser,
-          login: userLogin,
-          getLoggedInUser: getLoggedInUser,
-        }}
-      ></AuthContext.Provider>
+      {loading ? (
+        <>Loading...</>
+      ) : (
+        <AuthContext.Provider
+          value={{
+            loggedInUser: loggedInUser,
+            login: userLogin,
+            getLoggedInUser: getLoggedInUser,
+          }}
+        ></AuthContext.Provider>
+      )}
     </>
   );
 }
